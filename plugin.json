@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "theysaid",
+  "version": "1.0.0",
+  "description": "Search customer research, analyze projects and trends, and plan or run AI usability tests on public websites, public Figma prototype URLs, or uploaded designs.",
+  "author": {
+    "name": "TheySaid",
+    "url": "https://www.theysaid.io"
+  },
+  "homepage": "https://www.theysaid.io",
+  "repository": "https://github.com/TheySaid-Platform/theysaid-mcp",
+  "license": "MIT",
+  "keywords": [
+    "customer-research",
+    "usability-testing",
+    "product-research"
+  ]
+}
